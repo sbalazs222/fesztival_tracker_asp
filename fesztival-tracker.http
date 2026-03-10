@@ -1,0 +1,6 @@
+@fesztival_tracker_HostAddress = http://localhost:5139
+
+GET {{fesztival_tracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
